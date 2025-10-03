@@ -1,0 +1,14 @@
+opencv-python==4.9.0.80
+mediapipe==0.10.14
+tensorflow==2.15.0
+keras==2.15.0
+numpy==1.26.4
+matplotlib==3.8.0
+scikit-learn==1.5.2
+pandas==2.1.4
+gtts==2.5.3
+pydub==0.25.1
+streamlit==1.32.0
+kaggle==1.6.17
+tqdm==4.66.1
+soundfile==0.12.1
